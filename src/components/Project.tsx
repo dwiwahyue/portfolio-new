@@ -86,7 +86,7 @@ export default function Project() {
       <div className="text-center mb-10">
         <h2 className="text-3xl sm:text-4xl font-bold mt-2">Projects</h2>
         <p className="text-white/75 mt-3 max-w-xl mx-auto text-sm sm:text-base">
-          Sejumlah proyek yang saya bangun sambil mempelajari dan mengeksplorasi
+          Beberapa proyek yang saya bangun sambil mempelajari dan mengeksplorasi
           pengembangan web modern.
         </p>
       </div>

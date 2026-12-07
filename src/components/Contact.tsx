@@ -4,13 +4,11 @@ import { FiCheckCircle, FiMail, FiMapPin, FiSend } from "react-icons/fi";
 
 interface FormData {
   name: string;
-  email: string;
   message: string;
 }
 
 const initialForm: FormData = {
   name: "",
-  email: "",
   message: "",
 };
 
@@ -23,11 +21,11 @@ export default function Contact() {
 
   const handleSubmit = (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
-    if (!formData.name.trim() || !formData.email.trim() || !formData.message.trim()) {
+    if (!formData.name.trim() || !formData.message.trim()) {
       return;
     }
 
-    const text = `Halo, saya ${formData.name.trim()} (${formData.email.trim()}).\n\n${formData.message.trim()}`;
+    const text = `Halo, saya ${formData.name.trim()}.\n\n${formData.message.trim()}`;
     const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`;
 
     window.open(whatsappUrl, "_blank", "noopener,noreferrer");
@@ -38,7 +36,7 @@ export default function Contact() {
   return (
     <section id="contact" className="py-20 px-6 max-w-5xl mx-auto">
       <div className="text-center mb-12">
-        <h2 className="text-3xl sm:text-4xl font-bold mt-2">Contact Me</h2>
+        <h2 className="text-3xl sm:text-4xl font-bold mt-2">Hubungi Saya</h2>
         <p className="text-white/75 mt-3 max-w-xl mx-auto text-sm sm:text-base">
           Punya ide proyek, pertanyaan, atau sekadar ingin menyapa? Jangan ragu untuk
           menghubungi saya!
@@ -130,26 +128,6 @@ export default function Contact() {
                     setFormData((prev) => ({ ...prev, name: e.target.value }))
                   }
                   placeholder="Nama"
-                  className="w-full rounded-xl bg-white/5 border border-white/15 px-4 py-2.5 text-sm text-white placeholder:text-white/40 focus:outline-none focus:border-rose-300 transition-colors"
-                />
-              </div>
-
-              <div>
-                <label
-                  htmlFor="email"
-                  className="block text-sm font-medium text-white/85 mb-1.5"
-                >
-                  Email
-                </label>
-                <input
-                  id="email"
-                  type="email"
-                  required
-                  value={formData.email}
-                  onChange={(e) =>
-                    setFormData((prev) => ({ ...prev, email: e.target.value }))
-                  }
-                  placeholder="you@example.com"
                   className="w-full rounded-xl bg-white/5 border border-white/15 px-4 py-2.5 text-sm text-white placeholder:text-white/40 focus:outline-none focus:border-rose-300 transition-colors"
                 />
               </div>

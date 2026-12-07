@@ -1,4 +1,5 @@
-import { FiArrowRight, FiGithub, FiMail } from "react-icons/fi";
+import { FiArrowRight, FiGithub } from "react-icons/fi";
+import { FaWhatsapp } from "react-icons/fa";
 
 export default function Home() {
   return (
@@ -51,10 +52,10 @@ export default function Home() {
             </a>
             <a
               href="#contact"
-              aria-label="Email"
+              aria-label="Whatsapp"
               className="p-2.5 rounded-full bg-white/5 hover:bg-white/15 hover:text-rose-200 border border-white/10 transition-colors"
             >
-              <FiMail size={20} />
+              <FaWhatsapp size={20} />
             </a>
           </div>
         </div>

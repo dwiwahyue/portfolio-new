@@ -33,8 +33,7 @@ const highlights = [
   {
     icon: FiSmartphone,
     title: "Responsive Design",
-    description:
-      "Membangun layout yang responsive di berbagai perangkat.",
+    description: "Membangun layout yang responsive di berbagai perangkat.",
   },
   {
     icon: FiLayers,
@@ -53,21 +52,22 @@ export default function About() {
 
       <div className="grid md:grid-cols-2 gap-8 items-start">
         <div className="rounded-3xl bg-white/10 backdrop-blur-md border border-[#ff8181]/20 p-6 sm:p-8 space-y-4">
-          <h3 className="text-xl font-semibold text-rose-200">
-            Saya adalah
-          </h3>
           <p className="text-white/80 leading-relaxed">
-            Saya Dwi Wahyudi, seorang pengembang web yang berfokus pada pembuatan aplikasi web yang modern, mudah diakses, dan memiliki performa tinggi. Saya senang mengubah masalah yang kompleks menjadi pengalaman digital yang sederhana dan intuitif.
+            Saya adalah seorang pengembang web yang berfokus pada pembuatan
+            aplikasi web yang modern, mudah diakses, dan memiliki performa
+            tinggi. Saya senang mengubah masalah yang kompleks menjadi
+            pengalaman digital yang sederhana dan intuitif.
           </p>
           <p className="text-white/80 leading-relaxed">
-            Saat ini sedang mendalami ekosistem JavaScript full-stack, arsitektur komponen, serta desain UI interaktif. Selalu antusias untuk mempelajari hal baru dan berkolaborasi dalam proyek-proyek yang bermanfaat.
+            Saat ini sedang mendalami ekosistem JavaScript full-stack,
+            arsitektur komponen, serta desain UI interaktif. Selalu antusias
+            untuk mempelajari hal baru dan berkolaborasi dalam proyek-proyek
+            yang bermanfaat.
           </p>
         </div>
 
         <div className="rounded-3xl bg-white/10 backdrop-blur-md border border-[#ff8181]/20 p-6 sm:p-8 space-y-5">
-          <h3 className="text-xl font-semibold text-rose-200">
-            Tech Stack
-          </h3>
+          <h3 className="text-xl font-semibold text-rose-200">Tech Stack</h3>
           <div className="grid grid-cols-2 sm:grid-cols-3 gap-3">
             {skills.map(({ name, icon: Icon }) => (
               <div
