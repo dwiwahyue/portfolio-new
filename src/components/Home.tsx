@@ -1,4 +1,4 @@
-import { FiArrowRight, FiGithub, FiLinkedin, FiMail } from "react-icons/fi";
+import { FiArrowRight, FiGithub, FiMail } from "react-icons/fi";
 
 export default function Home() {
   return (
@@ -48,15 +48,6 @@ export default function Home() {
               className="p-2.5 rounded-full bg-white/5 hover:bg-white/15 hover:text-rose-200 border border-white/10 transition-colors"
             >
               <FiGithub size={20} />
-            </a>
-            <a
-              href="https://www.linkedin.com/in/dwiwahyue4/"
-              target="_blank"
-              rel="noreferrer"
-              aria-label="LinkedIn"
-              className="p-2.5 rounded-full bg-white/5 hover:bg-white/15 hover:text-rose-200 border border-white/10 transition-colors"
-            >
-              <FiLinkedin size={20} />
             </a>
             <a
               href="#contact"
