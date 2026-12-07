@@ -64,13 +64,10 @@ export default function Contact() {
   return (
     <section id="contact" className="py-20 px-6 max-w-5xl mx-auto">
       <div className="text-center mb-12">
-        <span className="text-xs font-semibold uppercase tracking-widest text-rose-300">
-          Get in Touch
-        </span>
         <h2 className="text-3xl sm:text-4xl font-bold mt-2">Contact Me</h2>
         <p className="text-white/75 mt-3 max-w-xl mx-auto text-sm sm:text-base">
-          Have a project idea, question, or just want to say hello? Feel free to
-          reach out!
+          Punya ide proyek, pertanyaan, atau sekadar ingin menyapa? Jangan ragu untuk
+          menghubungi saya!
         </p>
       </div>
 
@@ -110,17 +107,16 @@ export default function Contact() {
           {submitted ? (
             <div className="flex flex-col items-center justify-center text-center py-8 space-y-4">
               <FiCheckCircle className="text-rose-300" size={44} />
-              <h3 className="text-xl font-semibold">Message Sent!</h3>
+              <h3 className="text-xl font-semibold">Pesan Terkirim!</h3>
               <p className="text-sm text-white/80 max-w-sm">
-                Thank you for reaching out. I&apos;ll get back to you as soon as
-                possible.
+                Terima kasih sudah menghubungi saya. Saya akan segera membalasnya.
               </p>
               <button
                 type="button"
                 onClick={() => setSubmitted(false)}
                 className="px-5 py-2 rounded-full bg-white/10 hover:bg-white/20 border border-[#ff8181]/20 text-sm font-medium transition-colors"
               >
-                Send Another Message
+                Kirim Pesan Lainnya
               </button>
             </div>
           ) : (
@@ -140,7 +136,7 @@ export default function Contact() {
                   onChange={(e) =>
                     setFormData((prev) => ({ ...prev, name: e.target.value }))
                   }
-                  placeholder="Your name"
+                  placeholder="Nama"
                   className="w-full rounded-xl bg-white/5 border border-white/15 px-4 py-2.5 text-sm text-white placeholder:text-white/40 focus:outline-none focus:border-rose-300 transition-colors"
                 />
               </div>
